@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tienda Café Dos Culturas</title>
+
+<style>
+    body {
+        font-family: "Poppins", sans-serif;
+        margin: 0;
+        background: #f4efe9;
+        color: #333;
+    }
+
+    header {
+        background: linear-gradient(120deg, #5a3825, #8b5a3c);
+        color: white;
+        padding: 30px 20px;
+        text-align: center;
+        border-radius: 0 0 25px 25px;
+    }
+
+    header h1 {
+        margin: 0;
+        font-size: 2rem;
+    }
+
+    .container {
+        max-width: 900px;
+        margin: auto;
+        padding: 20px;
+    }
+
+    .card {
+        background: white;
+        padding: 20px;
+        border-radius: 20px;
+        box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+        margin-bottom: 20px;
+    }
+
+    .subtitle {
+        font-weight: bold;
+        margin-bottom: 10px;
+        color: #5a3825;
+        font-size: 1.2rem;
+    }
+
+    .horarios div {
+        display: flex;
+        justify-content: space-between;
+        padding: 6px 0;
+        border-bottom: 1px solid #e8e2dd;
+    }
+
+    .galeria {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+        gap: 10px;
+    }
+
+    .galeria img {
+        width: 100%;
+        border-radius: 12px;
+        object-fit: cover;
+        height: 120px;
+    }
+
+    .btn {
+        display: block;
+        background: #8b5a3c;
+        color: white;
+        padding: 12px;
+        text-align: center;
+        text-decoration: none;
+        border-radius: 12px;
+        margin-top: 15px;
+        font-weight: bold;
+    }
+
+    .btn:hover {
+        background: #6f452e;
+    }
+
+    footer {
+        text-align: center;
+        margin-top: 40px;
+        padding: 20px;
+        font-size: 0.9rem;
+        color: #7a6f68;
+    }
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Tienda Café Dos Culturas<br>y Dulce Mujer de Café</h1>
+    <p>📍 Zacatlán, Puebla</p>
+</header>
+
+<div class="container">
+
+    <div class="card">
+        <div class="subtitle">📆 Horario</div>
+        <div class="horarios">
+            <div><span>Lunes</span><span>8 a.m. – 8 p.m.</span></div>
+            <div><span>Martes</span><span>8 a.m. – 8 p.m.</span></div>
+            <div><span>Miércoles</span><span>8 a.m. – 8 p.m.</span></div>
+            <div><span>Jueves</span><span>8 a.m. – 8 p.m.</span></div>
+            <div><span>Viernes</span><span>8 a.m. – 8 p.m.</span></div>
+            <div><span>Sábado</span><span>8 a.m. – 8 p.m.</span></div>
+            <div><span>Domingo</span><span>8 a.m. – 8 p.m.</span></div>
+        </div>
+    </div>
+
+    <div class="card">
+        <div class="subtitle">📍 Ubicación</div>
+        <p><strong>3 de Mayo 6, Barrio Ayehualulco, 73310 Zacatlán, Puebla</strong></p>
+
+        <iframe 
+            width="100%" 
+            height="250" 
+            style="border:0; border-radius: 15px; margin-top: 10px;"
+            loading="lazy"
+            allowfullscreen 
+            src="https://www.google.com/maps/embed/v1/place?q=3+de+Mayo+6+Zacatlán+Puebla&key=YOUR_API_KEY">
+        </iframe>
+        <p style="font-size: 0.8rem; color:#777;">(Puedes agregar tu API Key si quieres que el mapa funcione)</p>
+    </div>
+
+    <div class="card">
+        <div class="subtitle">☎️ Contacto</div>
+        <p><strong>Teléfono:</strong> 797 109 8713</p>
+
+        <a class="btn" href="tel:7971098713">Llamar ahora</a>
+    </div>
+
+    <div class="card">
+        <div class="subtitle">📸 Galería</div>
+
+        <div class="galeria">
+            <img src="https://via.placeholder.com/300x200.png?text=Tostadora+de+Cafe" alt="Foto 1">
+            <img src="https://via.placeholder.com/300x200.png?text=Interior+de+la+Tienda" alt="Foto 2">
+            <img src="https://via.placeholder.com/300x200.png?text=Entrada" alt="Foto 3">
+            <img src="https://via.placeholder.com/300x200.png?text=Cafe+Local" alt="Foto 4">
+        </div>
+    </div>
+
+</div>
+
+<footer>
+    © 2025 Tienda Café Dos Culturas – Página generada por IA
+</footer>
+
+</body>
+</html>
